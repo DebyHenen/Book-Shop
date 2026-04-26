@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Shop</title>
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body onload="onInit()">
+  <h1>Book Shop</h1>
+  <div class="container">
+    <div class="table-actions">
+      <button onclick="onAddBook()" class="btn add">Add Book</button>
+    </div>
+    <table class="books-table">
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Price</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody class="book-list"></tbody>
+    </table>
+
+    <div class="msg"></div>
+  </div>
+
+  <dialog class="update-modal">
+    <form method="dialog" onsubmit="onSaveBook()">
+      <h2></h2>
+      <label>Title: </label>
+      <input class="book-title" type="text" placeholder="Enter book title" required>
+
+      <label>Price: </label>
+      <input class="book-price" type="number" placeholder="Enter book price" required>
+
+      <button type="button" class="btn" onclick="onCloseModal()">Cancel</button>
+      <button class="btn">Save</button>
+    </form>
+
+  </dialog>
+
+  <dialog class="book-details-modal">
+    <form method="dialog">
+      <h2></h2>
+      <img class="modal-img-cover" src="" alt="Book cover">
+      <p class="book-info"></p>
+      <div class="modal-price"></div>
+      <button class="btn">Close</button>
+    </form>
+  </dialog>
+
+  <script src="js/util.service.js"></script>
+  <script src="js/storage.service.js"></script>
+  <script src="js/book.service.js"></script>
+  <script src="js/book.controller.js"></script>
+</body>
+
+</html>

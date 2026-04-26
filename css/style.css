@@ -1,0 +1,118 @@
+body {
+    font-family: Gisha, sans-serif;
+}
+
+h1 {
+    text-align: center;
+}
+
+.books-table {
+    width: 100%;
+    max-width: 800px;
+    border-collapse: collapse;
+    font-size: 20px;
+    margin: 0 auto;
+}
+
+.books-table th,
+.books-table td {
+    border: 1px solid #bdbdbd;
+    padding: 12px 14px;
+    text-align: left;
+}
+
+.books-table thead th {
+    background-color: #9d9d9d;
+    font-weight: bold;
+}
+
+.books-table tbody tr:nth-child(odd) {
+    background-color: #f9f8f8;
+}
+
+.books-table tbody tr:nth-child(even) {
+    background-color: #dddddd;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    border: none;
+    padding: 8px 18px;
+    border-radius: 10px;
+    font-family: Gisha, sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #dddddd;
+}
+
+.read {
+    background-color: #55c2f6;
+}
+
+.update {
+    background-color: #f3cd4c;
+}
+
+.delete {
+    background-color: #f46426;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+.msg {
+    margin: 60px auto 0;
+    width: fit-content;
+    text-align: center;
+    padding: 12px 18px;
+    background-color: #333;
+    color: white;
+    border-radius: 8px;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.msg.show {
+    opacity: 1;
+}
+
+.container {
+    width: 50%;
+    margin: 0 auto;
+}
+
+.table-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 10px;
+}
+
+.update-modal label,
+.update-modal input {
+    display: block;
+    margin-bottom: 12px;
+}
+
+.book-details-modal {
+    width: 40%;
+    max-width: 400px;
+    font-family: Gisha, sans-serif;
+    font-size: 18px;
+}
+
+.modal-img-cover {
+    width: 140px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.book-details-modal .btn {
+    margin-top: 10px;
+}
